@@ -54,7 +54,7 @@ Atrium menghimpun banyak mini-app dalam satu aplikasi yang ringkas. Data disimpa
 
 ## Pasang
 
-1. Muat turun **`atrium-0.2.0.apk`** daripada [keluaran terkini](https://github.com/Apizr00/atrium-releases/releases/latest).
+1. Muat turun **`atrium-0.2.2.apk`** daripada [keluaran terkini](https://github.com/Apizr00/atrium-releases/releases/latest).
 2. Buka fail itu di telefon. Jika Android bertanya, benarkan pemasangan daripada sumber tersebut.
 3. Log masuk. Atrium ialah app peribadi, jadi pendaftaran akaun ditutup.
 
@@ -68,7 +68,7 @@ Atrium menghimpun banyak mini-app dalam satu aplikasi yang ringkas. Data disimpa
 Bandingkan hasil arahan ini dengan `SHA256SUMS.txt` dalam keluaran yang sama:
 
 ```bash
-shasum -a 256 atrium-0.2.0.apk
+shasum -a 256 atrium-0.2.2.apk
 ```
 </details>
 

@@ -1,5 +1,19 @@
 # Sejarah versi
 
+## 0.2.2 (2026-12-10)
+
+Popup kemas kini boleh ditutup.
+
+**Penambahbaikan**
+- Popup kemas kini kini ada butang tutup, jadi boleh dipasang kemudian
+
+## 0.2.1 (2026-12-10)
+
+Pembetulan paparan skrin penuh.
+
+**Pembetulan**
+- Kandungan tidak lagi bertindih dengan status bar dan butang navigasi semasa diskrol
+
 ## 0.2.0 (2026-12-10)
 
 Kategori Kewangan, interaksi yang lebih pantas, dan halaman Perihal.
