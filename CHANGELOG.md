@@ -1,5 +1,21 @@
 # Sejarah versi
 
+## 0.6.0 (2026-12-10)
+
+Rupa baharu yang lebih berwarna, dengan Hari ini sebagai satu garis masa.
+
+**Baharu**
+- Hari ini memaparkan satu garis masa daripada semua modul: lewat, rutin, hari ini dan akan datang
+- Halaman Apps dengan jubin berwarna, carian dan sematan (tekan lama jubin)
+- Kewangan menjadi satu hub dengan tab Ringkasan, Perbelanjaan, Bajet, Bil, Langganan dan Hutang
+
+**Penambahbaikan**
+- Lima tab di telefon: Hari ini, Apps, Tambah, Cari dan Saya
+- Akaun dan Tetapan digabung dalam Saya
+- Setiap modul ada warna ikon sendiri
+- Senarai lebih kemas dengan baris berkumpulan
+- Sidebar baharu dengan Disematkan dan kumpulan modul
+
 ## 0.5.0 (2026-12-10)
 
 Kunci app dengan PIN, pemberitahuan APK baharu dan APK separuh saiz.
