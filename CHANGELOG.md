@@ -1,5 +1,21 @@
 # Sejarah versi
 
+## 0.7.0 (2026-12-10)
+
+Kewangan dirombak gaya Monline: kalendar bayaran, lejar bayaran, perubahan harga dan pindah tarikh.
+
+**Baharu**
+- Perlu dibayar di Ringkasan dan Kalendar bayaran dengan status setiap bil, langganan dan hutang
+- Bil dan caj langganan yang dibayar dicatat terus dalam Perbelanjaan
+- Langganan bayar automatik atau manual, dengan sejarah bayaran
+- Perubahan harga berjadual untuk langganan, dengan sejarah harga
+- Pindah tarikh satu bayaran dari kalendar (sehingga 31 hari)
+
+**Penambahbaikan**
+- Kategori, cara bayar dan pautan untuk bil dan langganan
+- Bajet dengan julat 1, 3, 6 atau 12 bulan, dan amaun langganan ikut kitaran, sebulan atau setahun
+- Monogram berwarna untuk bil, langganan dan hutang tanpa logo
+
 ## 0.6.0 (2026-12-10)
 
 Rupa baharu yang lebih berwarna, dengan Hari ini sebagai satu garis masa.
