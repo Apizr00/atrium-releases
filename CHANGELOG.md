@@ -1,5 +1,21 @@
 # Sejarah versi
 
+## 0.8.0 (2026-12-10)
+
+Bil dan Langganan kini satu modul: Bil & Langganan.
+
+**Baharu**
+- Bil & Langganan: satu senarai dengan penapis Bil, Langganan dan Dihentikan
+- Bil boleh bulanan tanpa tarikh tetap, atau berkitar mingguan dan tahunan
+- Kemajuan bayaran bulan ini di atas senarai
+
+**Penambahbaikan**
+- Butang Dibayar pada kad, editor dan kalendar untuk bayaran manual
+- Pautan lama ke Bil dibuka terus dalam Bil & Langganan
+
+**Pembetulan**
+- Jumlah bulan ini mengira caj tanpa tarikh tetap yang sudah dibayar
+
 ## 0.7.0 (2026-12-10)
 
 Kewangan dirombak gaya Monline: kalendar bayaran, lejar bayaran, perubahan harga dan pindah tarikh.
