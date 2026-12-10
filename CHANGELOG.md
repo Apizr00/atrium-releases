@@ -1,5 +1,17 @@
 # Sejarah versi
 
+## 0.3.1 (2026-12-10)
+
+Pembaikan modul Fokus, popup kemas kini yang lebih jelas dan helaian bawah di Android.
+
+**Penambahbaikan**
+- Popup kemas kini muncul bila app dibuka atau disambung semula, dengan pilihan Mulakan semula atau Nanti.
+
+**Pembetulan**
+- Skrin Fokus tidak lagi crash, dan sesi fokus tidak lagi tertimpa oleh data pemasa.
+- Helaian bawah kini rapat ke tepi bawah skrin.
+- Sync tidak lagi terhenti sepenuhnya bila pelayan belum mempunyai satu koleksi.
+
 ## 0.3.0 (2026-12-10)
 
 Modul Jurnal.
