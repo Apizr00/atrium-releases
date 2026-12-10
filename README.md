@@ -4,7 +4,7 @@
 
 <h1 align="center">Atrium</h1>
 
-<h3 align="center">Superapp peribadi: tugasan, nota, tabiat dan kewangan dalam satu app</h3>
+<h3 align="center">Superapp peribadi: tugasan, nota, tabiat, jurnal dan kewangan dalam satu app</h3>
 
 <p align="center">
   <a href="https://github.com/Apizr00/atrium-releases/releases/latest"><img src="https://img.shields.io/badge/MUAT_TURUN_APK-111827?style=for-the-badge&logo=android&logoColor=white" alt="Muat turun APK"></a>
@@ -43,6 +43,12 @@ Atrium menghimpun banyak mini-app dalam satu aplikasi yang ringkas. Data disimpa
 | **Hutang** | Hutang dan piutang, bayaran ansuran |
 | **Langganan** | Kitaran mingguan, bulanan atau tahunan dengan peringatan |
 | **Bil** | Hari bayar bulanan, status lewat dan rekod bayaran |
+
+### Hidup harian
+
+| Modul | Apa yang boleh dibuat |
+|---|---|
+| **Jurnal** | Satu entri sehari dengan mood, kotak tulis pantas dan paparan setahun |
 
 ### Di seluruh app
 
