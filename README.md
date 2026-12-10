@@ -4,22 +4,78 @@
 
 <h1 align="center">Atrium</h1>
 
-<h3 align="center">Superapp peribadi yang menghimpun banyak mini-app</h3>
+<h3 align="center">Superapp peribadi: tugasan, nota, tabiat dan kewangan dalam satu app</h3>
 
 <p align="center">
-  <a href="https://github.com/Apizr00/atrium-releases/releases/latest"><img src="https://img.shields.io/badge/MUAT_TURUN_APK-111827?style=for-the-badge" alt="Muat turun APK"></a>
+  <a href="https://github.com/Apizr00/atrium-releases/releases/latest"><img src="https://img.shields.io/badge/MUAT_TURUN_APK-111827?style=for-the-badge&logo=android&logoColor=white" alt="Muat turun APK"></a>
+  <a href="https://github.com/Apizr00/atrium-releases/issues"><img src="https://img.shields.io/badge/LAPOR_ISU_%2F_CADANGAN-4b5563?style=for-the-badge" alt="Lapor isu atau cadangan"></a>
 </p>
 
-### Pasang (Android)
+<p align="center">
+  <img src="https://img.shields.io/github/v/release/Apizr00/atrium-releases?label=versi" alt="Versi terkini">
+  <img src="https://img.shields.io/badge/platform-Android-3ddc84" alt="Android">
+  <img src="https://img.shields.io/badge/offline--first-ya-2563eb" alt="Offline-first">
+</p>
+
+---
+
+Atrium menghimpun banyak mini-app dalam satu aplikasi yang ringkas. Data disimpan di peranti dahulu, jadi ia terus pantas tanpa internet, kemudian disegerak bila dalam talian.
+
+## Ciri
+
+### Produktiviti
+
+| Modul | Apa yang boleh dibuat |
+|---|---|
+| **Tugasan** | Inbox, hari ini, akan datang dan menunggu; komitmen dengan orang; leret untuk selesai atau tunda |
+| **Nota** | Tag, pin, carian, simpan automatik dan pautan antara nota |
+| **Kebiasaan** | Tanda harian, streak dan peta 16 minggu |
+| **Fokus** | Pemasa Pomodoro dengan log sesi |
+| **Matlamat** | Tarikh sasaran dan pencapaian dengan bar kemajuan |
+
+### Kewangan
+
+| Modul | Apa yang boleh dibuat |
+|---|---|
+| **Ringkasan** | Carta bulanan, kos ikut kategori dan komitmen akan datang |
+| **Perbelanjaan** | Catat pantas mengikut kategori |
+| **Bajet** | Had bulanan dengan amaran bila hampir terlebih |
+| **Hutang** | Hutang dan piutang, bayaran ansuran |
+| **Langganan** | Kitaran mingguan, bulanan atau tahunan dengan peringatan |
+| **Bil** | Hari bayar bulanan, status lewat dan rekod bayaran |
+
+### Di seluruh app
+
+- Carian merentas semua modul
+- Peringatan harian
+- Tema cerah, gelap atau ikut sistem
+- Eksport data (JSON)
+- Modul boleh dihidupkan atau dimatikan
+
+## Pasang
 
 1. Muat turun **`atrium-0.2.0.apk`** daripada [keluaran terkini](https://github.com/Apizr00/atrium-releases/releases/latest).
-2. Buka fail itu di telefon dan benarkan pemasangan daripada sumber tersebut apabila diminta.
-3. Log masuk. Atrium ialah app peribadi: pendaftaran akaun ditutup.
+2. Buka fail itu di telefon. Jika Android bertanya, benarkan pemasangan daripada sumber tersebut.
+3. Log masuk. Atrium ialah app peribadi, jadi pendaftaran akaun ditutup.
 
-Untuk menyemak muat turun, bandingkan dengan `SHA256SUMS.txt` dalam keluaran yang sama.
+> APK ini tidak diedarkan melalui Play Store, jadi Play Protect mungkin memberi amaran semasa pemasangan.
 
-### Lagi
+**Mengemas kini:** pasang APK baharu terus di atas yang lama. Jangan nyahpasang dahulu, supaya data di peranti kekal.
 
-- [Sejarah versi](CHANGELOG.md)
+<details>
+<summary>Sahkan muat turun (pilihan)</summary>
 
-Repo ini hanya untuk muat turun. Kod sumber tidak didedahkan.
+Bandingkan hasil arahan ini dengan `SHA256SUMS.txt` dalam keluaran yang sama:
+
+```bash
+shasum -a 256 atrium-0.2.0.apk
+```
+</details>
+
+## Sejarah versi
+
+Lihat [CHANGELOG.md](CHANGELOG.md).
+
+---
+
+<p align="center">Dibangunkan oleh <a href="https://github.com/Apizr00">Hafiz Rodzli</a>. Repo ini untuk muat turun sahaja; kod sumber tidak didedahkan.</p>
