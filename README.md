@@ -28,7 +28,7 @@ Atrium menghimpun banyak mini-app dalam satu aplikasi yang ringkas. Data disimpa
 | Modul | Apa yang boleh dibuat |
 |---|---|
 | **Tugasan** | Inbox, hari ini, akan datang dan menunggu; komitmen dengan orang; leret untuk selesai atau tunda |
-| **Nota** | Tag, pin, carian, simpan automatik dan pautan antara nota |
+| **Nota** | Markdown dengan kotak semak, tag, pin, carian, simpan automatik dan pautan antara nota |
 | **Kebiasaan** | Tanda harian, streak dan peta 16 minggu |
 | **Fokus** | Pemasa Pomodoro dengan log sesi |
 | **Matlamat** | Tarikh sasaran dan pencapaian dengan bar kemajuan |
@@ -49,6 +49,11 @@ Atrium menghimpun banyak mini-app dalam satu aplikasi yang ringkas. Data disimpa
 | Modul | Apa yang boleh dibuat |
 |---|---|
 | **Jurnal** | Satu entri sehari dengan mood, kotak tulis pantas dan paparan setahun |
+| **Kejayaan** | Catat kejayaan kecil dan rasa syukur |
+| **Senarai beli** | Tambah pantas, tanda dibeli dan kongsi sebagai teks |
+| **Resipi** | Simpan resipi, rancang makan seminggu dan hantar bahan ke senarai beli |
+| **Kenalan** | Hari lahir dan peringatan untuk berhubung |
+| **Perjalanan** | Itinerari, senarai semak dan peringatan bertolak |
 
 ### Di seluruh app
 
@@ -60,7 +65,7 @@ Atrium menghimpun banyak mini-app dalam satu aplikasi yang ringkas. Data disimpa
 
 ## Pasang
 
-1. Muat turun **`atrium-0.3.1.apk`** daripada [keluaran terkini](https://github.com/Apizr00/atrium-releases/releases/latest).
+1. Muat turun **`atrium-0.4.0.apk`** daripada [keluaran terkini](https://github.com/Apizr00/atrium-releases/releases/latest).
 2. Buka fail itu di telefon. Jika Android bertanya, benarkan pemasangan daripada sumber tersebut.
 3. Log masuk. Atrium ialah app peribadi, jadi pendaftaran akaun ditutup.
 
@@ -74,7 +79,7 @@ Atrium menghimpun banyak mini-app dalam satu aplikasi yang ringkas. Data disimpa
 Bandingkan hasil arahan ini dengan `SHA256SUMS.txt` dalam keluaran yang sama:
 
 ```bash
-shasum -a 256 atrium-0.3.1.apk
+shasum -a 256 atrium-0.4.0.apk
 ```
 </details>
 

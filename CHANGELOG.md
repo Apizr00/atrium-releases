@@ -1,5 +1,17 @@
 # Sejarah versi
 
+## 0.4.0 (2026-12-10)
+
+Lima modul harian baharu, dan Nota kini menyokong markdown.
+
+**Baharu**
+- Kejayaan: catat kejayaan dan rasa syukur dalam garis masa
+- Senarai beli: tambah pantas, tanda dibeli dan kongsi sebagai teks
+- Resipi: simpan resipi, rancang makan seminggu dan hantar bahan ke senarai beli
+- Kenalan: hari lahir, peringatan untuk berhubung dan rekod setiap hubungan
+- Perjalanan: itinerari ikut hari, senarai semak dan peringatan bertolak
+- Nota menyokong markdown, dengan mod baca dan kotak semak yang boleh ditanda
+
 ## 0.3.1 (2026-12-10)
 
 Pembaikan modul Fokus, popup kemas kini yang lebih jelas dan helaian bawah di Android.
