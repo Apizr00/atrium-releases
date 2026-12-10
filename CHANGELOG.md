@@ -1,0 +1,32 @@
+# Sejarah versi
+
+## 0.2.0 (2026-12-10)
+
+Kategori Kewangan, interaksi yang lebih pantas, dan halaman Perihal.
+
+**Baharu**
+- Kategori Kewangan: Ringkasan, Perbelanjaan, Bajet, Hutang, Langganan dan Bil
+- Ringkasan kewangan dengan carta bulanan, kos ikut kategori dan komitmen akan datang
+- Leret baris: Tugasan (selesai atau tunda), Kebiasaan (tanda hari ini) dan Bil (tanda dibayar)
+- Toast "Buat asal" selepas menanda, menunda atau membayar
+- Halaman Perihal dengan butiran binaan dan sejarah versi
+
+**Penambahbaikan**
+- Modul dikumpul ikut kategori (Produktiviti, Kewangan) di sidebar dan Tetapan
+- Komitmen digabung ke dalam Tugasan; pautan lama melencong secara automatik
+- Cincin pemasa Fokus, animasi kotak semak, dan raikan streak 7, 30, 100 dan 365 hari
+
+**Pembetulan**
+- Latar gelap helaian bawah tidak dipaparkan dan ketik di luar tidak menutupnya
+
+## 0.1.0 (2026-12-09)
+
+Keluaran pertama: shell, sync luar talian dan kategori Produktiviti.
+
+**Baharu**
+- Utama, carian global, Akaun dan Tetapan, dengan layout bar bawah, sidebar dan dua panel
+- Data disimpan di peranti dan disegerak ke PocketBase bila dalam talian
+- Produktiviti: Nota, Tugasan, Komitmen, Kebiasaan, Fokus dan Matlamat
+- Peringatan harian (Android), eksport data JSON, dan modul boleh dihidup atau dimatikan
+- Tema cerah, gelap atau ikut sistem
+- APK Android dibina dan dikeluarkan melalui GitHub Actions
