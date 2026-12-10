@@ -1,5 +1,13 @@
 # Sejarah versi
 
+## 0.3.0 (2026-12-10)
+
+Modul Jurnal.
+
+**Baharu**
+- Modul Jurnal: satu entri sehari dengan mood lima tahap dan catatan
+- Paparan Setahun, kotak tulis pantas dan log mood dari Utama
+
 ## 0.2.2 (2026-12-10)
 
 Popup kemas kini boleh ditutup.
