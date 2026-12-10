@@ -1,5 +1,17 @@
 # Sejarah versi
 
+## 0.5.0 (2026-12-10)
+
+Kunci app dengan PIN, pemberitahuan APK baharu dan APK separuh saiz.
+
+**Baharu**
+- Kunci app: PIN 4 digit dan cap jari, semasa dibuka dan selepas 30 saat di belakang
+- Pemberitahuan bila ada APK baharu, terus dengan butang muat turun
+
+**Penambahbaikan**
+- APK separuh saiz (49 MB) untuk telefon 64-bit
+- Kongsi log kemas kini dari Perihal untuk menyiasat kemas kini yang tidak terpasang
+
 ## 0.4.0 (2026-12-10)
 
 Lima modul harian baharu, dan Nota kini menyokong markdown.

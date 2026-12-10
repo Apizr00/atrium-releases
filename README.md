@@ -59,19 +59,22 @@ Atrium menghimpun banyak mini-app dalam satu aplikasi yang ringkas. Data disimpa
 
 - Carian merentas semua modul
 - Peringatan harian
+- Kunci app dengan PIN dan cap jari
 - Tema cerah, gelap atau ikut sistem
 - Eksport data (JSON)
 - Modul boleh dihidupkan atau dimatikan
 
 ## Pasang
 
-1. Muat turun **`atrium-0.4.0.apk`** daripada [keluaran terkini](https://github.com/Apizr00/atrium-releases/releases/latest).
+Perlukan telefon Android 64-bit (arm64), iaitu hampir semua telefon sejak 2017.
+
+1. Muat turun **`atrium-0.5.0.apk`** daripada [keluaran terkini](https://github.com/Apizr00/atrium-releases/releases/latest).
 2. Buka fail itu di telefon. Jika Android bertanya, benarkan pemasangan daripada sumber tersebut.
 3. Log masuk. Atrium ialah app peribadi, jadi pendaftaran akaun ditutup.
 
 > APK ini tidak diedarkan melalui Play Store, jadi Play Protect mungkin memberi amaran semasa pemasangan.
 
-**Mengemas kini:** pasang APK baharu terus di atas yang lama. Jangan nyahpasang dahulu, supaya data di peranti kekal.
+**Mengemas kini:** app memberitahu bila ada APK baharu. Pasang APK baharu terus di atas yang lama. Jangan nyahpasang dahulu, supaya data di peranti kekal.
 
 <details>
 <summary>Sahkan muat turun (pilihan)</summary>
@@ -79,7 +82,7 @@ Atrium menghimpun banyak mini-app dalam satu aplikasi yang ringkas. Data disimpa
 Bandingkan hasil arahan ini dengan `SHA256SUMS.txt` dalam keluaran yang sama:
 
 ```bash
-shasum -a 256 atrium-0.4.0.apk
+shasum -a 256 atrium-0.5.0.apk
 ```
 </details>
 
